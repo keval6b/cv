@@ -1,6 +1,6 @@
 # CV
 
-One master file, [`keval-kapdee-cv.tex`](keval-kapdee-cv.tex). Role is a compile-time flag; edit facts once and every PDF follows. Location is not a variant: every PDF says UK citizen, open to Singapore or worldwide remote only, with 1 month notice.
+One master file, [`keval-kapdee-cv.tex`](keval-kapdee-cv.tex). Role is a compile-time flag; edit facts once and every PDF follows. Location is not a variant: every PDF says UK citizen, open to Kuala Lumpur or worldwide remote only, with 1 month notice.
 
 | Role | Title |
 | --- | --- |
