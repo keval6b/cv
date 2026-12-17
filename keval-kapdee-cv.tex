@@ -21,7 +21,7 @@
 }{%
     \position{Founding / Product Engineer}%
 }
-\address{UK citizen | Kuala Lumpur or worldwide remote only | 1 month notice}
+\address{UK citizen | 1 month notice}
 
 %\mobile{}
 \email{keval@kapdee.uk}
@@ -45,13 +45,11 @@
             Cloud and platform engineer with 4+ years shipping production infrastructure, including a year-in-industry placement.
             Cut cloud spend by up to 70\%, migrated live applications to AWS with under 5 minutes downtime, and stood up Kubernetes on AWS with kubeadm for multi-environment rollout.
             Championed a reusable CI/CD system adopted as the client standard for 30 apps across 20+ teams.
-            First-class Computer Science BSc, University of Nottingham. AWS DevOps Engineer Professional, Solutions Architect Associate.
-            Open to Kuala Lumpur or worldwide remote only for cloud, platform, and cost work.%
+            First-class Computer Science BSc, University of Nottingham. AWS DevOps Engineer Professional, Solutions Architect Associate.%
         }{%
             Founding and product engineer who ships production systems from zero to revenue: AWS, LLM products, and full-stack.
             Retained as part-owner after a 3-month contract to ship v1. Took a press-release platform to \$600 MRR in month 1, raised LLM eval accuracy from 40\% to 90\%, and delivered self-serve Stripe billing in under 3 weeks.
-            First-class Computer Science BSc, University of Nottingham. AWS DevOps Engineer Professional, Solutions Architect Associate.
-            Open to Kuala Lumpur or worldwide remote only for founding, product, and applied AI work.%
+            First-class Computer Science BSc, University of Nottingham. AWS DevOps Engineer Professional, Solutions Architect Associate.%
         }
     \end{cvparagraph}
 
@@ -134,6 +132,16 @@
     \end{cvitems}
     
     \cvsection{Notable Personal Projects}
+
+    \ifcvrole{product}{%
+        \cventry
+        {Bants: multiplayer party games (\href{https://bants.app}{bants.app})}
+        {2026 - Present}
+
+        \begin{cvparagraph}
+            Built a web app where players join by QR code and play on their phones while a TV shows the game. Used WebSockets and Cloudflare Durable Objects to keep screens in sync. Integrated Stripe Checkout for in-game purchases and instrumented gameplay, room failures and purchases in PostHog.
+        \end{cvparagraph}
+    }{}
 
     \cventry
     {Self-Hosted Home Lab}
